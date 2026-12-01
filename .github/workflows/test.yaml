@@ -25,7 +25,7 @@ jobs:
                     # assert() lines run (and count as covered), as in `composer test`
                     ini-values: zend.assertions=1
 
-            -   uses: ramsey/composer-install@v3
+            -   uses: ramsey/composer-install@v4
 
             -   name: PHPStan
                 run: composer stan
